@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Deals & Reviews — Tổng hợp ưu đãi & mã giảm giá</title>
+  <meta name="description" content="Trang tổng hợp đánh giá và ưu đãi sản phẩm. Hỗ trợ affiliate, donate và nhận mã giảm qua email." />
+  <meta name="keywords" content="ưu đãi, giảm giá, review, affiliate, mã giảm" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Deals & Reviews — Tổng hợp ưu đãi" />
+  <meta property="og:description" content="Đánh giá trung thực, tổng hợp mã giảm giá và ưu đãi từ nhiều sàn." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#f5f7fb; --card:#fff; --accent:#0b74de; --muted:#6b7280; --maxw:1100px;
+      font-family: Inter, Roboto, Arial, Helvetica, sans-serif; color:#111;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:0 16px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#65d6ff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav a{margin-left:12px;color:var(--muted);text-decoration:none;font-size:14px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:20px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 24px rgba(10,16,30,0.05)}
+    h1{margin:0;font-size:26px}
+    p.lead{color:var(--muted);margin:8px 0 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+    .product{display:flex;flex-direction:column;gap:10px;border-radius:10px;overflow:hidden}
+    .product img{width:100%;height:160px;object-fit:cover}
+    .price{font-weight:700;color:var(--accent)}
+    .row{display:flex;gap:8px;align-items:center}
+    .btn{display:inline-block;padding:10px 12px;border-radius:9px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-ghost{border:1px solid #e6e9ef;background:transparent;color:#111}
+    footer{margin-top:18px;padding:12px;border-radius:10px;background:var(--card);color:var(--muted);font-size:13px}
+    .small{font-size:13px;color:var(--muted)}
+    input[type="email"]{padding:10px;border-radius:8px;border:1px solid #e6e9ef;min-width:160px}
+    @media(max-width:880px){.hero{grid-template-columns:1fr} .brand .hide-sm{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">DR</div>
+        <div>
+          <div style="font-weight:700">Deals & Reviews</div>
+          <div class="small">So sánh & tổng hợp ưu đãi</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#products">Sản phẩm</a>
+        <a href="#newsletter">Nhận mã giảm</a>
+        <a href="#about">Về chúng tôi</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <main class="card">
+        <h1>Top ưu đãi hôm nay — Đánh giá trung thực</h1>
+        <p class="lead">Chúng tôi tổng hợp mã giảm và ưu đãi từ nhiều sàn. Một số link là affiliate — nếu bạn mua qua link đó chúng tôi có thể nhận hoa hồng.</p>
+
+        <!-- Product grid -->
+        <div id="products" class="grid">
+          <!-- Product A -->
+          <article class="product card">
+            <img src="https://via.placeholder.com/800x480?text=Headphone+X" alt="Headphone X">
+            <div style="padding:0 6px 12px 6px">
+              <h3 style="margin:6px 0 6px">Headphone X — Âm thanh rõ, chống ồn tốt</h3>
+              <div class="row">
+                <div class="price">₫1,490,000</div>
+                <div class="small">Rating: ★★★★☆</div>
+              </div>
+              <p class="small" style="margin:8px 0 10px">Mô tả ngắn: Thích hợp cho học online, call. Pin 30h.</p>
+              <div class="row">
+                <!-- REPLACE the href below with your affiliate link -->
+                <a class="btn btn-primary" href="YOUR_AFFILIATE_LINK" target="_blank" rel="noopener noreferrer">Mua ưu đãi</a>
+                <a class="btn btn-ghost" href="#detailA">Xem chi tiết</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product B -->
+          <article class="product card">
+            <img src="https://via.placeholder.com/800x480?text=Laptop+Mini" alt="Laptop Mini">
+            <div style="padding:0 6px 12px 6px">
+              <h3 style="margin:6px 0 6px">Laptop Mini — Hiệu năng cho học tập</h3>
+              <div class="row">
+                <div class="price">₫6,390,000</div>
+                <div class="small">Best value</div>
+              </div>
+              <p class="small" style="margin:8px 0 10px">Mô tả ngắn: Cpu tiết kiệm, pin 8h, nhẹ 1.2kg.</p>
+              <div class="row">
+                <a class="btn btn-primary" href="YOUR_AFFILIATE_LINK" target="_blank" rel="noopener noreferrer">Mua kèm mã</a>
+                <a class="btn btn-ghost" href="#detailB">So sánh</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product C -->
+          <article class="product card">
+            <img src="https://via.placeholder.com/800x480?text=Smartphone+Y" alt="Smartphone Y">
+            <div style="padding:0 6px 12px 6px">
+              <h3 style="margin:6px 0 6px">Smartphone Y — Pin trâu, chip mạnh</h3>
+              <div class="row">
+                <div class="price">₫4,750,000</div>
+                <div class="small">Premium choice</div>
+              </div>
+              <p class="small" style="margin:8px 0 10px">Mô tả ngắn: Camera 50MP, sạc nhanh 67W.</p>
+              <div class="row">
+                <a class="btn btn-primary" href="YOUR_AFFILIATE_LINK" target="_blank" rel="noopener noreferrer">Mua ngay</a>
+                <a class="btn btn-ghost" href="#detailC">Đánh giá</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Quick tips -->
+        <div style="margin-top:14px;padding:12px;border-radius:10px;background:#f9fbff;border:1px solid #e6f1ff;color:var(--muted)">
+          <strong>Gợi ý:</strong> Luôn so sánh giá, chờ flash sale và dùng mã giảm (nếu có) để tiết kiệm. Mua qua link affiliate giúp duy trì website này.
+        </div>
+
+      </main>
+
+      <aside class="card">
+        <h3>Ủng hộ & Đăng ký nhận mã</h3>
+        <p class="small">Nếu bạn thấy hữu ích, ủng hộ để mình tiếp tục cập nhật ưu đãi.</p>
+
+        <div style="margin-top:8px;display:flex;gap:8px;flex-direction:column">
+          <!-- Replace YOUR_PAYPAL_LINK with your real donate link -->
+          <a class="btn btn-primary" href="YOUR_PAYPAL_LINK" target="_blank" rel="noopener noreferrer">Donate / Ủng hộ</a>
+
+          <!-- Newsletter form: replace action with your endpoint (Formspree, Mailchimp, etc.) -->
+          <form id="subscribeForm" action="YOUR_FORM_ENDPOINT" method="POST" onsubmit="onSubscribe(event)" style="display:flex;gap:8px;align-items:center">
+            <input type="email" name="email" placeholder="Email của bạn" required />
+            <button class="btn btn-primary" type="submit">Đăng ký</button>
+          </form>
+
+          <div style="padding:8px;border-radius:8px;background:#fff;border:1px solid #eef3ff;color:var(--muted);font-size:13px">Tiết lộ affiliate: Một số link là link affiliate — chúng tôi có thể nhận hoa hồng khi bạn mua.</div>
+        </div>
+
+        <!-- Ad placeholder -->
+        <div style="margin-top:12px;padding:12px;border-radius:8px;background:#f8fafc;border:1px dashed #e6eef7;color:var(--muted);font-size:13px">Vị trí quảng cáo — chèn mã Google AdSense hoặc banner tại đây.</div>
+
+        <div style="margin-top:12px;font-size:13px;color:var(--muted)">
+          <strong>Liên hệ:</strong>
+          <div class="small">email@example.com</div>
+        </div>
+      </aside>
+    </section>
+
+    <footer id="about">
+      <div class="card" style="padding:12px">
+        <strong>Về chúng tôi</strong>
+        <p class="small" style="margin-top:8px">Trang này tổng hợp ưu đãi và bài đánh giá để giúp bạn tìm hàng tốt với giá hợp lý. Vui lòng đọc chính sách bảo mật & điều khoản (thêm khi có).</p>
+        <p class="small" style="margin-top:8px">Bạn cần mình tùy biến trang (thêm bài review, chèn AdSense, tích hợp Formspree hoặc soạn nội dung chuẩn SEO)? Mình làm tiếp.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function onSubscribe(e){
+      e.preventDefault();
+      const form = e.target;
+      const email = form.querySelector('input[name="email"]').value;
+      if(!email || !email.includes('@')){ alert('Vui lòng nhập email hợp lệ'); return; }
+      // If you have a real endpoint, remove the preventDefault and let the form submit.
+      alert('Cảm ơn! Email của bạn đã được ghi nhận (demo).');
+      form.reset();
+    }
+  </script>
+</body>
+</html>
